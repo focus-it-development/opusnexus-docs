@@ -36,9 +36,9 @@ If a PDF has form fields, they show with a light teal tint. Click and type, or p
 Many PDFs look like forms but cannot be filled in, such as a printed Google Form or a scanned paper form.
 
 1. Click **Prepare form** in the toolbar.
-2. Click **Find fields**. OpusPages finds the answer lines, checkbox rows, and ovals, and names each field after its question. Each answer line gets its own field so text sits on the line. When a question has several lines, typing flows onto the next line as one fills up, and Enter moves down a line.
+2. Click **Find fields**. OpusPages finds the answer lines (drawn lines or a row of underscores), checkbox rows, ovals, printed circles, and rows of numbers to circle, and names each field after its question (sub-items get names like Q9a). A printed circle (YES / NO) fills with a dot when chosen, and a number gets a ring drawn around it, so the finished PDF looks marked by hand. Each answer line gets its own field so text sits on the line. When a question has several lines, typing flows onto the next line as one fills up, and Enter moves down a line.
 3. Check the list on the right. Rename a field by editing its name, or remove one with the x.
-4. To add a field yourself, pick a type (Text, Paragraph, Checkbox, Dropdown, or Date) and drag a box on the page.
+4. To add a field yourself, pick a type (Text, Paragraph, Checkbox, Dropdown, or Date) and drag a box on the page. A single click with Checkbox centers it on the spot, and near a printed circle, number, or box it snaps onto it.
 5. Click **Make fillable**. The PDF now has real form fields that anyone can fill in, in any PDF reader.
 
 ## Sign

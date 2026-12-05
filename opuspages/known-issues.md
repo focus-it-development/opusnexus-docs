@@ -3,7 +3,7 @@
 These are the current Beta limits. Most are on the plan.
 
 1. Windows x64 only for now. A Mac version is planned.
-2. OpusPages is not yet offered as the default app for PDFs. Open files from the app or drop them on the window.
+2. Windows does not let an app make itself the default for PDFs. OpusPages shows up in Open with, and you can set it as the default in Settings, Apps, Default apps.
 3. The existing text in a PDF cannot be edited. Add a text box instead.
 4. Scanned PDFs cannot be searched, and Find fields cannot read them yet. You can still place fields on a scan by hand.
 5. Password protected PDFs open read only.
